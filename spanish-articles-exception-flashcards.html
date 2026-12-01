@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Spanish Articles: Exception Flashcards</title>
 <style>
 :root{color-scheme:light;--ink:#18222d;--muted:#596979;--line:#dce4eb;--paper:#fff;--wash:#f2f6fa;--blue:#215ca8;--blue2:#163f70;--green:#177245}
@@ -10,6 +10,20 @@
 </style>
 <style>
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}body{min-width:320px}.card{touch-action:manipulation}.controls button{min-height:48px;min-width:96px}@media(max-width:560px){.wrap{padding:18px 12px 32px}.top{gap:8px}.top h1{font-size:1.45rem}.card,.face{min-height:clamp(320px,55vh,440px)}.face{padding:24px 18px}.controls{gap:8px;margin:16px 0 10px}.controls button{flex:1 1 40%;padding:12px 10px}.controls #flip{flex-basis:100%;order:-1}}
+</style>
+<style>
+@media(max-width:560px){
+  .wrap{padding-top:calc(18px + env(safe-area-inset-top));padding-bottom:calc(32px + env(safe-area-inset-bottom))}
+  .top{flex-wrap:wrap;gap:8px}
+  .top>div:first-child{flex:1 1 220px;min-width:0}
+  .count{margin-left:auto}
+  .card,.face{min-height:clamp(360px,62svh,520px)}
+  .face{padding:24px 18px;overflow-wrap:anywhere;overflow-y:auto}
+  .tap{margin-top:16px}
+  .controls button{min-height:50px}
+}
+@media(max-width:360px){.top h1{font-size:1.32rem}.card,.face{min-height:360px}.controls button{min-width:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
 </style>
 </head>
 <body>
